@@ -1,8 +1,5 @@
 This is a polling web application called smartvote developed by:-
-Garvit Shrestha
-Nitendra KC
-Rupesh Basnet
-Subhas Chandra Rai
+
 
 This was developed for the credited minor project in the BCIS course at Apex College, Pokhara University.
 
